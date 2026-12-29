@@ -18,7 +18,7 @@ native report export, same-folder selection and keyboard rescan. Both app
 entitlement guards match production. All four required PNGs were inspected.
 This generated-folder case does not establish complete access enforcement or
 fresh installation; all ten failed activations remain preserved.
-Current source also [repairs Files navigation for folder and scan actions](docs/fixes/files-action-navigation.md).
+Current source also [repairs Files navigation for folder and scan actions](docs/fixes/2026/11-12/files-action-navigation.md).
 Its separate [app-only native compilation passed](docs/results/2026/11-12/files-navigation-build.md).
 The refreshed0.1.1 preview includes that navigation repair.
 The [current universal preview scope](docs/proposals/preview-refresh.md)
@@ -123,3 +123,5 @@ establish those claims. No certificate, Apple account or paid enrollment was cre
 This native local app needs neither Vercel nor Supabase. Source publication and
 native/runtime proof are separate requirements; the all-project goal remains
 active.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
