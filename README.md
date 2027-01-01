@@ -4,11 +4,21 @@
 > **Project family:** [OS Apps](https://github.com/alvarovillalbaa#os-apps) · **Area:** macOS
 <!-- project-family:end -->
 
-Last updated: 2026-11-12
+Last updated: 2027-01-01
 
 A native Mac utility for finding large local files, reviewing what to remove,
 and tracking available disk space. SwiftUI, AppKit and Foundation; no account,
 network service, model call, runtime dependency or cloud upload.
+
+**Two files can share a name and tell very different stories about storage.**
+
+[Download the macOS 15+ preview](https://github.com/alvarovillalbaa/roomlet/releases/download/v0.1.1-preview.1/Roomlet-0.1.1-macos-universal.zip) · [Offline exercise](docs/launch/index.html) · [Watch the 30-second walkthrough](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+
+[![Roomlet offline exercise showing how to compare file sizes and review a selection before deciding what to keep.](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+**Try the example.** Download [index.html](docs/launch/index.html) using **Download raw file** and open it locally without an account or API key. Both the video and the interactive example show a browser exercise. It uses four fictional metadata records. There is no filesystem access, Trash operation or free-space measurement.
+
+Read the preview checksum, manifest and signing limits below before opening the native archive. For a build without launch, see [Local development](#local-development).
 
 **Native compilation, all 29 core checks and strict ad-hoc package verification
 passed.** [Results and both earlier failures](docs/results/2026/11-05/native-checks.md)
